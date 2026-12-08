@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Created on Mon Dec  7 18:09:00 2026
+
+  @author: macbuildssys
+-->
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="showMusic" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showVolume" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showBrightness" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showBattery" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showNotifications" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showBluetooth" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="position" type="Double">
+      <default>0.5</default>
+    </entry>
+    <entry name="makeRoom" type="Bool">
+        <default>true</default>
+    </entry>
+    <entry name="tuckWhenMaximised" type="Bool">
+      <default>false</default>
+    </entry>
+    <!-- Messages over full screen apps: 0 urgent only, 1 all, 2 none -->
+    <entry name="overFullScreen" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="levelsOverFullScreen" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="revealAtTop" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="excludedApps" type="StringList">
+      <default></default>
+    </entry>
+    <!-- Seconds before a notification leaves by itself, 0 keeps it until dismissed -->
+    <entry name="notificationTimeout" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="scrollVolume" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showDrives" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="openAtTop" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showCopies" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showCopyProgress" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- Set while Perch has the Disks & Devices popup switched off -->
+    <entry name="turnedOffDevicePopup" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="inCaptures" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="hidePlasmaPopups" type="Bool">
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>

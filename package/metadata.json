@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "macbuildssys" }],
+        "Category": "System Information",
+        "Description": "A bird's-eye view of everything that's going on",
+        "EnabledByDefault": true,
+        "Icon": "perch",
+        "Id": "org.macbuildssys.perch",
+        "License": "MIT",
+        "Name": "Perch",
+        "Version": "0.0.1"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "SystemServices"
+}

@@ -1,0 +1,18 @@
+build/
+build-*/
+cmake-build-*/
+
+# Packages
+*.deb
+*.zip
+
+# Editors
+.vscode/
+.idea/
+*.user
+*.swp
+*.asc
+SHA256SUMS
+
+# Unit tests are kept local
+/tests/
